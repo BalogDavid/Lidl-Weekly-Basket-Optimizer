@@ -1,0 +1,27 @@
+group,product,size,packs,kg,cost,bought_before
+vegetables,Freshona Fasole rosie ATG: 255g,425ml,1,0.255,3.45,yes
+vegetables,Morcovi,per kg,,0.500,1.50,yes
+vegetables,Ceapa galbena,per kg,,0.500,1.15,no
+vegetables,Varza alba,per kg,,0.500,1.25,no
+fruit,Mere golden ro CAL II,per kg,,0.500,0.99,yes
+fruit,Mere Golden kg,per kg,,0.250,1.25,no
+fruit,Mere rosii kg,per kg,,0.500,2.50,no
+meat,Culinea Nuggets curcan congelate,1000g,1,1.000,18.29,yes
+cold_cuts,Pikok Salam Italian,400g,1,0.400,11.29,yes
+cold_cuts,Pikok Pate sort. SK 38,150g,1,0.150,4.69,yes
+fish,Nixe Ton MSC maruntit in suc propriu,"160g, ATG 112g",1,0.112,4.29,no
+fish,Nixe File macrou in sos tomat,170g,1,0.170,6.99,no
+eggs,10 Oua M Sol,10buc,1,0.550,10.99,no
+cheese,Milbona Crema din branza proaspata,200g,1,0.200,5.99,yes
+milk,"Pilos Lapte proaspat 1,5% ESL",1l,1,1.000,4.39,yes
+starches,Combino Penne Rigatte grau dur,500g,1,0.500,3.79,yes
+starches,Combino Farfalle grau dur,500g,1,0.500,3.79,yes
+starches,Cartofi albi,per kg,,0.500,1.45,no
+starches,Crownfield Fulgi de ovaz,500g,1,0.500,2.69,no
+ready_meals,Trattoria Alfredo Pizza coapta pe vatra Margherita,3x300g,1,0.900,15.69,yes
+snacks,Snack Day Covrigi mari mac,250g,1,0.250,2.49,yes
+snacks,Rulou cu mere,150g,1,0.150,2.99,yes
+snacks,Melc cu stafide,80g,1,0.080,1.49,yes
+snacks,Sondey Rulouri vanilie,280g,1,0.280,5.99,yes
+drinks,Freeway Bautura carbo. Cola 0% zahar,2l,3,6.000,11.97,yes
+drinks,Freeway PM_Limonada cu pulpa 12%,"0,33l",1,0.330,2.69,yes
